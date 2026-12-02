@@ -1,1 +1,32 @@
-ECHO is on.
+GIT & GIT HUB
+
+GIT HUB - 
+
+Its is a online Platform - to store the Datas. 
+
+its like a cloud or drive - and we have spl process in that git hub
+
+git hub we have own place - we have a own repo
+
+We can upload a word, pdf , zip , code and programming files.
+
+git hub users developers, Business owners , youtube , freelancing.
+
+git have a private & Public Process
+
+git hub link - https://github.com/
+
+
+
+GIT Software
+
+link - https://git-scm.com/install/windows
+
+
+GIT - its version control in your local system.
+git is a software to track your files and local folders and project flow - gut track the every movement in your 
+Local file system.
+
+git is a connection between local system to GitHub repos.
+
+
