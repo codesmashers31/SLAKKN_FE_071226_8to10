@@ -1,0 +1,92 @@
+Website - web development - full stack with web.
+
+File and Folder
+
+HTML
+
+CSS
+
+Tailwindcss - BS
+
+Java Script
+
+React
+
+SQL
+
+Git
+
+Git Hub
+
+Resume Making 
+
+Mock Interviews 
+
+You Need a Notes Proper - Note
+
+Folders
+File 
+Extensions - filename - .html, .css ,.js, .jsx , .sql , .pdf, .doc , .ppt , .png , .svg
+
+4 type of file names casing - 
+
+1. Don't Use Space while your creating folders and files.
+
+1. Camel case - userName, userAge, userEmailData.
+2. pascal case(upper camel case) -  UserName, UserAge, userEmailData
+3. snake case - User_Name, user_Age, user_Email_Data.
+4. kabab case - user-Name, user-Age, user-Email-Data.
+
+
+
+
+
+
+
+
+
+
+
+ARPANET - 1969 - 
+
+Network Email - 1971
+
+TCP/IP - 1973-1974
+
+TCP/IP - 1983 
+
+
+193.66.345.354
+
+DNS - google.com - 1983
+
+www - tim  - 1989
+
+html,http,url 1990
+
+public web - 1991
+
+mosaic browser - 1993
+
+w3c - standard
+
+1995 - JavaScript - pap - java 
+
+1996 - css
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
