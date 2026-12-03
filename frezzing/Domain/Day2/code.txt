@@ -1,0 +1,36 @@
+We have a Markup Language - and Programming Language.
+
+We need to learn first Environment Setup - write the code 
+
+Text Editor - to write the code.
+
+Notepad - 
+
+Notepad ++ - 
+
+Sublime - 
+
+ATOM - Brackets
+
+VB  - 
+
+VSC - 
+
+
+Code with Extensions  index.html, fileName.js, filename.py
+
+
+
+Browser - it must be in default browser Google Chrome - in your System for all the Open process.
+
+
+Complier - Blinks
+
+Css color - scssom
+
+JS - V8 engine
+
+ 
+
+
+
