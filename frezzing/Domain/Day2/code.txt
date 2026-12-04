@@ -30,7 +30,29 @@ Css color - scssom
 
 JS - V8 engine
 
+
+Service - product
+
+Ecom - woocom - wordpress website - wix websites - shopify website
+
+
+Company's - service - product - AI -LLM
+
+
  
+Website - Product Based Website - CRM - LMS
+
+
+
+File - Folders - Server
+
+html,css,react,
+
+js(node js),python,java,dotnet
+
+sql - mongodb
+
+
 
 
 
