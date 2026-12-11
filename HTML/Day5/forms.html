@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="shortcut icon" href="assets/images/google-logo.jpg" type="image/x-icon">
+</head>
+<body>
+    <center>
+    <header>
+        <div>
+            <img src="assets/images/google-logo.webp" width="200" alt="">
+        </div>
+        <br/>
+        <div>
+            <a href="index.html">Home</a> ||
+            <a href="forms.html" target="_blank">Forms</a> ||
+            <a href="products.html">Products</a> 
+        </div>
+    </header>
+    </center>
+    <br/>
+    <main>
+        <section>
+            <a href="index.html" target="_blank">Back</a>
+        </section>
+        <section>
+            <div>
+                <form>
+                    <table>
+                        <tr>
+                            <td><label>Enter the Name</label></td>
+                            <td><input type="text" placeholder="Enter the Name" required  /></td>
+                        </tr>
+                        
+                    </table>
+                  
+                   
+                   <label for="">Enter the Age</label>
+                   <input type="number" placeholder="Enter the Valid Age" min="18" max="35">
+                   <label for="">Enter the Mobile Number*</label>
+                   <input type="tel" placeholder="ENter the 10 Digit Number" minlength="10" maxlength="10" required>
+                   <label for="">ENter the Email*</label>
+                   <input type="email" placeholder="Enter the Email" required>
+                   <label for="">Choose Gender</label>
+                   <input type="radio" name="gender" />Male
+                   <input type="radio" name="gender" />Female
+
+                   <label for="">Choose the Skills</label>
+                   <input type="checkbox" name="skills">HTML
+                   <input type="checkbox" name="skills">BS
+                   <input type="checkbox" name="skills">JS
+                   <input type="checkbox" name="skills">CSS
+                 
+                   <label for="">Select Catogery*</label>
+                   <select required>
+                     <option value="" disabled selected>Select One</option>
+                     <option value="html">HTML</option>
+                     <option value="css">CSS</option>
+                     <option value="js">JS</option>
+
+                   </select>
+                  <label for="">Enter the About</label>
+                   <textarea placeholder="Enter the Des"></textarea>
+                   <input type="submit" value="Register">
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

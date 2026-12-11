@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+    <link rel="shortcut icon" href="assets/images/google-logo.jpg" type="image/x-icon">
+</head>
+<body>
+    <center>
+    <header>
+        <div>
+            <img src="assets/images/google-logo.webp" width="200" alt="">
+        </div>
+        <br/>
+        <div>
+            <a href="index.html">Home</a> ||
+            <a href="forms.html" target="_blank">Forms</a> ||
+            <a href="products.html">Products</a> 
+        </div>
+    </header>
+    </center>
+    <br/>
+    <center>
+         <main>
+        <div>
+            <img src="assets/images/images.jpg"  alt="">
+        </div>
+    </main>
+    </center>
+  
+    <section>
+        <div>
+            <h2>AI content</h2>
+            <p>
+Common Uses
+
+• Writing & marketing: Blog drafts, social media captions, ad copy, summaries, and video scripts.
+• Visuals & media: AI-generated images, video clips, voiceovers, and photo or video edits.
+• Workflows: Brainstorming, outlining, transcribing audio, and repurposing one piece of content across formats.</p>
+        </div>
+    </section>
+
+    <section>
+        <div>
+            <h2>Pros & Watch-Outs</h2>
+            <ul>
+                <li><strong>Speed & scale:</strong> Drafts ideas faster and cuts down repetitive production work.</li>
+                <li><strong>Generic tone & accuracy:</strong> Outputs can sound repetitive or include mistakes, so human editing and fact-checking matter.</li>
+                <li><strong>Search & trust:</strong> Search engines like Google don't ban AI content outright, but they penalize low-effort spam and reward helpful, accurate work backed by real expertise.</li>
+            </ul>
+        </div>
+    </section>
+
+    <audio controls>
+        <source src="assets/media/audio.mp3" />
+    </audio>
+
+    <video controls>
+       <source src="assets/media/download.mp4" />
+    </video>
+
+    <iframe src="https://www.w3schools.com/java/default.asp" frameborder="0"></iframe>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/52wyY9Sc0pU?si=1PVVbjVyBqZhDH_l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <div style="position:relative;width:600px;max-width:100%;height:450px;">
+<iframe width="100%" height="100%" src="https://www.google.com/maps?q=K.+K.+Nagar%2C+Chennai%2C+Tamil+Nadu+600078&amp;z=14&amp;t=m&amp;hl=en&amp;output=embed" style="border:0;display:block;width:100%;height:100%;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Google Map of K. K. Nagar, Chennai, Tamil Nadu 600078"></iframe>
+<a href="https://sites.google.com/view/embed-maps/" target="_blank" rel="noopener" style="position:absolute;left:2px;bottom:-2px;z-index:900;padding:0;background:transparent;border:0;border-radius:0;font:10px/14px Arial,Helvetica,sans-serif;color:#000;text-decoration:none;">Google embed maps</a>
+<div id="map_e80nta62_weather" style="position:absolute;right:10px;top:10px;z-index:10;display:none;width:max-content;max-width:calc(100% - 20px);padding:5px 7px 4px;background:#fff;border-radius:5px;box-shadow:0 1px 4px rgba(0,0,0,.30);font-family:Arial,Helvetica,sans-serif;color:#202124;">
+ <div style="display:flex;align-items:flex-start;gap:7px;">
+  <div style="min-width:42px;text-align:center;"><span style="display:block;font-size:9px;line-height:11px;color:#5f6368;">Now</span><span id="map_e80nta62_weather_icon" style="display:block;margin:1px 0;font-size:19px;line-height:20px;"></span><span id="map_e80nta62_weather_temp" style="display:block;font-size:12px;font-weight:700;line-height:14px;"></span></div>
+  <div style="min-width:42px;text-align:center;"><span style="display:block;font-size:9px;line-height:11px;color:#5f6368;">Tomorrow</span><span id="map_e80nta62_weather_icon1" style="display:block;margin:1px 0;font-size:19px;line-height:20px;"></span><span id="map_e80nta62_weather_temp1" style="display:block;font-size:12px;font-weight:700;line-height:14px;"></span></div>
+  <div style="min-width:42px;text-align:center;"><span style="display:block;font-size:9px;line-height:11px;color:#5f6368;">+2 days</span><span id="map_e80nta62_weather_icon2" style="display:block;margin:1px 0;font-size:19px;line-height:20px;"></span><span id="map_e80nta62_weather_temp2" style="display:block;font-size:12px;font-weight:700;line-height:14px;"></span></div>
+ </div>
+ <div style="margin-top:3px;padding-top:3px;border-top:1px solid #eee;text-align:right;font-size:8px;line-height:10px;color:#777;">by <a href="https://www.spaceref.com/" target="_blank" style="color:#5f6368;text-decoration:none;">SpaceRef.com</a></div>
+</div>
+</div>
+<script>
+(function(){
+ function weatherIconUrl(id,icon){id=Number(id)||800;var n=String(icon||"").slice(-1)==="n",name="cloudy";if(id>=200&&id<300)name="thunderstorms-rain";else if(id>=300&&id<400)name="drizzle";else if(id===500)name="drizzle";else if(id>=501&&id<=504)name="rain";else if(id===511)name="sleet";else if(id>=520&&id<600)name="rain";else if(id>=600&&id<700)name=(id>=611&&id<=616)?"sleet":"snow";else if(id===701||id===741)name=n?"fog-night":"fog-day";else if(id===711)name="smoke";else if(id===721)name=n?"haze-night":"haze-day";else if(id===731||id===751||id===761)name=n?"dust-night":"dust-day";else if(id===762)name="dust";else if(id===771)name="wind";else if(id===781)name="tornado";else if(id===800)name=n?"clear-night":"clear-day";else if(id===801||id===802)name=n?"partly-cloudy-night":"partly-cloudy-day";else if(id===803)name="cloudy";else if(id===804)name="overcast";return "https://cdn.jsdelivr.net/gh/basmilius/weather-icons@2.0.0/production/fill/all/"+name+".svg";}function setWeatherIcon(el,id,icon){
+   var image = new Image(34,34);
+   image.src = weatherIconUrl(id,icon);
+   image.alt = "";
+   image.style.cssText = "display:block;width:34px;height:34px;margin:0 auto;";
+   el.textContent = "";
+   el.appendChild(image);
+ }
+ fetch("https://api.weather-info.com/data/3.0/onecall?lat=13.0407966&lon=80.2029798&units=metric&appid=weather-info-site",{headers:{Accept:"application/json"}})
+  .then(function(r){if(!r.ok)throw new Error("weather");return r.json()})
+  .then(function(d){
+   if(!d||!d.current)return;var w=(d.current.weather&&d.current.weather[0])||{};
+   setWeatherIcon(document.getElementById("map_e80nta62_weather_icon"),w.id,w.icon);document.getElementById("map_e80nta62_weather_temp").textContent=Math.round(Number(d.current.temp))+"°";
+   function futureDay(dayOffset){if(Array.isArray(d.daily)&&d.daily[dayOffset]){var x=d.daily[dayOffset],wx=(x.weather&&x.weather[0])||{},t=(x.temp&&typeof x.temp==="object")?(x.temp.day!=null?x.temp.day:(x.temp.max!=null?x.temp.max:x.temp.min)):x.temp;return {id:wx.id,icon:wx.icon,temp:t};}if(Array.isArray(d.hourly)){var tz=Number(d.timezone_offset)||0,nowLocal=Math.floor(Date.now()/1000)+tz,base=new Date(nowLocal*1000),y=base.getUTCFullYear(),m=base.getUTCMonth(),day=base.getUTCDate()+dayOffset,best=null,bestDist=1e20;d.hourly.forEach(function(x){var local=new Date((Number(x.dt)+tz)*1000);if(local.getUTCFullYear()===y&&local.getUTCMonth()===m&&local.getUTCDate()===day){var dist=Math.abs(local.getUTCHours()-12);if(dist<bestDist){best=x;bestDist=dist}}});if(best){var wx=(best.weather&&best.weather[0])||{};return {id:wx.id,icon:wx.icon,temp:best.temp}}}return null;}
+   var d1=futureDay(1),d2=futureDay(2);if(d1){setWeatherIcon(document.getElementById("map_e80nta62_weather_icon1"),d1.id,d1.icon);document.getElementById("map_e80nta62_weather_temp1").textContent=Math.round(Number(d1.temp))+"°"}else{document.getElementById("map_e80nta62_weather_temp1").textContent="—"}if(d2){setWeatherIcon(document.getElementById("map_e80nta62_weather_icon2"),d2.id,d2.icon);document.getElementById("map_e80nta62_weather_temp2").textContent=Math.round(Number(d2.temp))+"°"}else{document.getElementById("map_e80nta62_weather_temp2").textContent="—"}document.getElementById("map_e80nta62_weather").style.display="block";
+  }).catch(function(){});
+})();
+</script>
+
+</body>
+</html>
