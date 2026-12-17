@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+.display{
+    
+    
+    background-color: aquamarine;
+    color: white;
+    padding: 20px;
+    display: inline;
+}
+
+.dispalyone{
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+}
+
+.dispalytwo{
+    height: 300px;
+    background-color: brown;
+    padding: 20px;
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    justify-content:center;
+    align-items: center;
+
+}
+
+.title{
+    background-color: azure;
+    padding: 10px;
+    font-size: 18px;
+    
+
+}
+
+.para{
+    background-color: azure;
+    padding: 10px;
+    font-size: 18px;
+    
+
+}

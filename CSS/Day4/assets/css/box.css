@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.parent{
+    background-color: aquamarine;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.title{
+    background-color: rgba(0, 0, 0, 0.284);
+    color: white;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 100px;
+     box-shadow: 0px 0px 11px 0px blue;
+}
+
+.img{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmqlFUxwSgMOkDC6t4gbZPsIZd3d4BJ6qdbE5uoXGuF29n7aP_PExgF7E&s=10);
+    width: 200px;
+    height: 200px;
+    
+}
