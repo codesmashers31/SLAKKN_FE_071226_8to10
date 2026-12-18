@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 12px;
+}
+
+.box{
+    background-color: rgb(67, 68, 69);
+    padding: 10px;
+}
+
+.title{
+    font-size: 20px;
+    padding: 5px;
+    background-color: blueviolet;
+    width: 100px;
+}
+
+
+.box1{
+    background-color: black;
+    color: #f0f8ff;
+    width: 100%;
+    padding: 20px;
+    font-size: 50px;
+}
+
+.title1{
+    background-color: white;
+    color: black;
+    width: 40%;
+    font-size: 120%;
+}
+
+.box3{
+    background-color: black;
+    color: #f0f8ff;
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+    
+}
+
+.title3{
+    font-size: 3rem;
+    
+}
+
